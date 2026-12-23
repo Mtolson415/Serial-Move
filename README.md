@@ -6,9 +6,11 @@ See [original setup](SETUP_GUIDE.md) and [Python variant](v2/SETUP_GUIDE.md). Us
 
 ## Current status and learning guides
 
-Existing JavaScript browser scripts and a Python/Playwright v2 implementation with placeholder configuration; no automated tests or root README were present.
+Both implementations require configuration. Automated tests were missing at the initial review.
 
 - [Documentation and options](docs/README.md)
 - [Review, risks, and completion sequence](docs/PROJECT-REVIEW.md)
 
-Maintain these guides with changes to setup, APIs, dependencies, decisions, and measured results.
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
